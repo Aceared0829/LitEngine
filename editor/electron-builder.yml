@@ -7,6 +7,8 @@ files:
   - electron/**
   - resources/**
   - package.json
+  - LICENSE
+  - LICENSE-SCOPE.md
   - '!node_modules/**'
   - '!release/**'
   - '!src/**'
