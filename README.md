@@ -140,6 +140,4 @@ Now you can run various build options:
 | `npm run build` | Build all engine flavors and type declarations | `build` |
 | `npm run docs` | Build engine [API reference docs](https://api.playcanvas.com/engine/) | `docs` |
 
-## Licensing of fork contributions
-
-The [upstream MIT license](LICENSE) applies to upstream work. [MITNC-1.0](editor/LICENSE) applies only to the Aceared0829 contributions listed in [License scope](editor/LICENSE-SCOPE.md). Earlier versions remain available under the terms under which they were received.
+Desktop editor packaging includes the [upstream PlayCanvas MIT license](editor/LICENSE-PLAYCANVAS) and [third-party notices](editor/THIRD_PARTY_NOTICES.md).

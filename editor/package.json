@@ -3,7 +3,6 @@
   "version": "0.1.0",
   "description": "Standalone desktop editor for LitEngine",
   "author": "LitEngine",
-  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "type": "module",
   "main": "electron/main.mjs",
